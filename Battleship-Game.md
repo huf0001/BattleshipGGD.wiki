@@ -3,9 +3,12 @@
 # Team Name and Title
 
 # Gameplay
+## Overview
 
-## Screenshots
+### Game screenshots and flow
 
-## UI
+### UI
+
+## Rules and Mechanic
 
 # Assets
