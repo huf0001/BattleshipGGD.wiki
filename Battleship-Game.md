@@ -9,6 +9,6 @@
 
 ### UI
 
-## Rules and Mechanic
+## Rules and Mechanics
 
 # Assets
