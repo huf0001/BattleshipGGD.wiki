@@ -7,9 +7,12 @@
 * Sam Trollope | 101109403
 
 # Gameplay
+## Overview
 
-## Screenshots
+### Game screenshots and flow
 
-## UI
+### UI
+
+## Rules and Mechanic
 
 # Assets
