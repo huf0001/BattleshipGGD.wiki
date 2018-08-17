@@ -16,4 +16,4 @@ There are currently three members within this project:
 * [Gameplay](https://github.com/huf0001/BattleshipGGD/wiki/Gameplay)
 * [Rules](https://github.com/huf0001/BattleshipGGD/wiki/Rules-and-Mechanics#rules)
 * [Mechanics](https://github.com/huf0001/BattleshipGGD/wiki/Rules-and-Mechanics#mechanics)
-* [UI](https://github.com/huf0001/BattleshipGGD/wiki/UI)
+* [Game Screens](https://github.com/huf0001/BattleshipGGD/wiki/Game-Screens)
