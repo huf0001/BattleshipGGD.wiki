@@ -10,7 +10,7 @@ There are currently three members within this project:
 
 ## Wiki Directory
 
-***You can also use the sidebar on the right (desktop) to navigate the wiki pages.**
+***You can also use the sidebar on the right (desktop) to navigate the wiki pages.***
 
 * [Assets](https://github.com/huf0001/BattleshipGGD/wiki/Assets)
 * [Gameplay](https://github.com/huf0001/BattleshipGGD/wiki/Gameplay)
