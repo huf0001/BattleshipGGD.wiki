@@ -1,1 +1,3 @@
-Welcome to the BattleshipGGD wiki!
+**Welcome to the BattleshipGGD wiki!**
+
+# Team Name and Title
