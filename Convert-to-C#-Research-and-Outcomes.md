@@ -36,4 +36,35 @@ I think I'll settle for SharpDevelop's Visual Studio 2017 extension.
 It seems the easiest, merely being an extension of Visual Studio, and
 more flexible than Tangible Software Solutions' converters.
 
+##Testing
+
+I downloaded and tinkered with SharpDevelop extension, but for some reason
+it did not want to convert the highlighted code to C#, nor the file as
+a whole.
+
+
+I instead switched to the Telerik Code Converter and pasted the VB.NET
+code in the text area; it did convert the code from VB.NET to C#. I think
+I'll stick with this tool for the rest of the code and paste its output
+into new .cs files.
+
 ## Results
+
+Completed the code conversion using Telerik Code Converter. The only
+issue it had was converting the file SeaGrid.vb; for some reason it
+threw an error. Got around that by converting that file using another
+in-browser code converter at 
+[CarlosAg.net](https://www.carlosag.net/tools/codetranslator/).
+
+
+Building the project after finishing the conversion, the terminal picked
+up a number of errors in the code; turns out the conversion tool declared
+each const as a "static const", which Visual Studio 2017 didn't like. 
+Went through and cleaned that up. 
+
+
+Furthermore, the secondary converter used for SeaGrid.vb had an issue where
+a number of methods wound up outside the bounds of the class, so that
+also had to be cleaned up before the program could be built. As a side note,
+the class DummyClass was also missing its return type declaration, so
+that needed to be cleaned up as well (I assumed it was a void method).
