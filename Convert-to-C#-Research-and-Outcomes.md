@@ -10,8 +10,8 @@ A quick Google search reveals that there are a number of in-browser tools
 for converting the raw code between VB.NET and C#. For example, there is:
 
 
-* The [Mind Fusion] (https://www.mindfusion.eu/convert-cs-vb.html) converter.
-* The [Telerik Code Converter] (http://converter.telerik.com/).
+* The [Mind Fusion](https://www.mindfusion.eu/convert-cs-vb.html) converter.
+* The [Telerik Code Converter](http://converter.telerik.com/).
 
 
 Both of them appear able to convert in both directions.
