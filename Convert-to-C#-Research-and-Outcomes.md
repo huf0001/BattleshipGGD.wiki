@@ -72,5 +72,5 @@ that needed to be cleaned up as well (I assumed it was a void method).
 
 Aside from that, there were a couple more code errors to fix in Player.cs,
 and the terminal had a warning about AIPlayer.cs. Those still need to be
-fixed. The above exempted, all the straightforward errors have been 
+fixed. The above exempted, all straightforward errors have been 
 rectified.
