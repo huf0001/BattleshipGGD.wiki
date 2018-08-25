@@ -68,3 +68,9 @@ a number of methods wound up outside the bounds of the class, so that
 also had to be cleaned up before the program could be built. As a side note,
 the class DummyClass was also missing its return type declaration, so
 that needed to be cleaned up as well (I assumed it was a void method).
+
+
+Aside from that, there were a couple more code errors to fix in Player.cs,
+and the terminal had a warning about AIPlayer.cs. Those still need to be
+fixed. The above exempted, all the straightforward errors have been 
+rectified.
