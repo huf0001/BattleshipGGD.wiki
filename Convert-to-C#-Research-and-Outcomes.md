@@ -10,8 +10,8 @@ A quick Google search reveals that there are a number of in-browser tools
 for converting the raw code between VB.NET and C#. For example, there is:
 
 
-* [Mind Fusion] (https://www.mindfusion.eu/convert-cs-vb.html)
-* [Telerik Code Converter] (http://converter.telerik.com/)
+* The [Mind Fusion] (https://www.mindfusion.eu/convert-cs-vb.html) converter.
+* The [Telerik Code Converter] (http://converter.telerik.com/).
 
 
 Both of them appear able to convert in both directions.
@@ -36,7 +36,7 @@ I think I'll settle for SharpDevelop's Visual Studio 2017 extension.
 It seems the easiest, merely being an extension of Visual Studio, and
 more flexible than Tangible Software Solutions' converters.
 
-##Testing
+## Testing
 
 I downloaded and tinkered with SharpDevelop extension, but for some reason
 it did not want to convert the highlighted code to C#, nor the file as
