@@ -1,5 +1,7 @@
 # Coding Standards Research
 
+We should have enough C# coding standards listed below to choose from for this project. There is a lot of overlap in what they each recommend, and, I think, little to no disagreement between them over any particular matter (or at least not that I can think of off the top of my head). Whichever we decide to go with, they're all pretty good, though the one we decide on should be discussed in terms of any conventions we disagree with and what to do in any such instances.
+
 ## DoFactory's C# coding standards
 
 The website www.dofactory.com has on its website [a set of C# coding standards, naming conventions, and best practices](https://www.dofactory.com/reference/csharp-coding-standards) it uses for C# coding:
@@ -188,6 +190,3 @@ In 2004, Code Project contributor T Manjaly published [an article outlining a se
 
 
 These conventions also strike me as sensible and suitable for our use, with a lot of overlap between these, and Microsoft and DoFactory's standards. If we don't use either of those, this one could be the one we decide to use.
-
-
-We should have enough C# coding standards to choose from for this project. There is a lot of overlap in what they each recommend, and, I think, little to no disagreement between them over any given matter (or at least not that I can think of off the top of my head).
