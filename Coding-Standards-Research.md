@@ -30,3 +30,13 @@ For each of these statements, they include a justification for it, and examples 
 
 
 Personally, I find this set of conventions to be a good one that before reading the linked article I pretty much adhered to anyway, for the most part at least. Might be the first set of C# standards I've read through so far here, but it's looking to be a pretty strong candidate to me.
+
+
+## Microsoft's C# coding conventions
+
+
+Microsoft has published online its [C# coding conventions/programming guide](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions):
+
+
+* Naming conventions
+** Test
