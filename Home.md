@@ -17,3 +17,5 @@ There are currently three members within this project:
 * [Rules](https://github.com/huf0001/BattleshipGGD/wiki/Rules-and-Mechanics#rules)
 * [Mechanics](https://github.com/huf0001/BattleshipGGD/wiki/Rules-and-Mechanics#mechanics)
 * [Game Screens](https://github.com/huf0001/BattleshipGGD/wiki/Game-Screens)
+* [Convert to C# Research and Outcomes](https://github.com/huf0001/BattleshipGGD/wiki/Convert-to-C%23-Research-and-Outcomes)
+* [Coding Standards Research](https://github.com/huf0001/BattleshipGGD/wiki/Coding-Standards-Research)
