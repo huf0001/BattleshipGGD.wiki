@@ -38,5 +38,26 @@ Personally, I find this set of conventions to be a good one that before reading 
 Microsoft has published online its [C# coding conventions/programming guide](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions):
 
 
-* Naming conventions
-** Test
+### Naming conventions
+
+* In short examples that don't include using directives,use namespace qualifications. If you know that a namespace is imported by default in a project, you don't have to fully qualify the names from that namespace. Qualified names can be broken after a dot (.) if they are too long for a single line.
+* You don't have to change the names of objects that were created using the Visual Studio designer tools to make them fit other guidelines.
+
+### Layout conventions
+
+* Use the default Code Editor settings (smart indenting, four-characters indents, tabs saved as spaces).
+* Write only one statement per line.
+* Write only one declaration per line.
+* If continuation lines are not indented automatically, indent them one tab stop (four spaces).
+Add at least one blank line between method definitions and property definitions.
+Use parentheses to make clauses in an expression apparent.
+
+### Commenting conventions
+
+* Place the comment on a separate line, not at the end of a line of code.
+* Begin comment text with an uppercase letter.
+* End comment text with a period.
+* Insert one space between the comment delimiter (//) and the comment text.
+* Do not create formatted blocks of asterisks around comments.
+
+#### Language Guidelines: String Data Type
