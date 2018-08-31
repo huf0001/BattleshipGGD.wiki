@@ -23,3 +23,4 @@ There are currently three members within this project:
 * [Game assets and resources](https://github.com/huf0001/BattleshipGGD/wiki/List-of-Resources)
 * [Convert to C# Research and Outcomes](https://github.com/huf0001/BattleshipGGD/wiki/Convert-to-C%23-Research-and-Outcomes)
 * [Coding Standards Research](https://github.com/huf0001/BattleshipGGD/wiki/Coding-Standards-Research)
+* [Internal Game Documentation Record](https://github.com/huf0001/BattleshipGGD/wiki/Documentation-Record)
