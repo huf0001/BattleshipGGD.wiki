@@ -53,8 +53,12 @@
 | /Resources/images/_SwinGameAni.jpg_ | Animation frame file for the swingame library. |
 | /Resources/images/_SwinGameAni.png_ | Animation frame file for the swingame animated logo. |
 ## Panels
+| Local Path | Use for file |
+| :--- |:---|
 | /Resources/panels/_FileDialog.txt_ | Contains panel information for the file dialog window. Linked to the _FileDialog.txt_ file in the /bundles/ directory. |
 ## Sounds
+| Local Path | Use for file |
+| :--- |:---|
 | /Resources/sounds/_error.wav_ | File used within the FileDialog panel that dictates if there is an error with the file navigation process. |
 | /Resources/sounds/_hit.wav_ | File used for a successful hit on an opponent's ship. |
 | /Resources/sounds/_horrordrone.wav_ | Main menu background music for the game. |
@@ -65,6 +69,8 @@
 | /Resources/sounds/_wastershot.wav_ | Sound played for missing a shot. |
 | /Resources/sounds/_winner.wav_ | Sound played when a game has been won. |
 ## Misc
+| Local Path | Use for file |
+| :--- |:---|
 | /Resources/_highscores.txt_ | Storage for the high scores of the players. |
 | /Resources/_SwinGame.icns_ | Icon information file. |
 | /Resources/_SwinGame.ico_ | Icon file for the game. |
