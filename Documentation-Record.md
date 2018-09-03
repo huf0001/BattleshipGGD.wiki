@@ -24,24 +24,7 @@ Ideally, this page should be updated as documentatioon is managed or maintained.
 * Each method has been documented
 ## src/GameResources
 * Loads different types of assets such as fonts, images and sounds into the game.
-* The following methods lack comments:
-    * LoadFonts
-    * LoadSounds
-    * LoadMusic
-    * ShowLoadingScreen
-    * PlaySwinGameIntro
-    * ShowMessage
-    * EndLoadingScreen
-    * NewFont
-    * NewImage
-    * NewTransparentColorImage
-    * NewTransparentColourImage
-    * NewSound
-    * NewMusic
-    * FreeFonts
-    * FreeImages
-    * FreeMusic
-    * FreeResources
+* Each method has been documented
 ## src/GameState
 * Controls the actions and view currently displayed to the player.
 * Is an _enum_
@@ -54,13 +37,7 @@ Ideally, this page should be updated as documentatioon is managed or maintained.
 * Each method has been documented
 ## src/UtilityFunctions
 * Includes a number of utility methods for drawing and interacting with the mouse.
-* The following methods lack comments:
-    * AddExplosion
-    * AddSplash
-    * AddAnimation
-    * UpdateAnimations
-    * DrawAnimations
-    * DrawAnimationSequence
+* Each method has been documented
 
 ***
 
@@ -98,10 +75,7 @@ Ideally, this page should be updated as documentatioon is managed or maintained.
 * Each method has been documented.
 ## model/Player
 * An interactable player grid where ships can be previewed and deployed.
-* The following methods lack comments:
-    * RandomiseDeployment
-    * Hits
-    * IsDestroyed
+* Each method has been documented.
 ## model/ResultOfAttack
 * Is an _enum_
 * Dictates the result of a player's attack (hit or miss)
@@ -118,11 +92,7 @@ Ideally, this page should be updated as documentatioon is managed or maintained.
     * Size
     * Number of hits taken
     * Location on grid
-* The following methods lack comments:
-    * Column
-    * Direction
-    * IsDestroyed
-    * Hit
+* Each method has been documented.
 ## model/ShipName
 * Stores the names of each ship in the game.
 * Each method has been documented.
