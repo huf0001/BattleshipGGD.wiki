@@ -1,4 +1,4 @@
-Ideally, this page should be updated as documentatioon is managed or maintained.
+Ideally, this page should be updated as documentation is managed or maintained.
 
 ***
 
