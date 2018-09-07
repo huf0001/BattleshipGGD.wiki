@@ -128,3 +128,40 @@ The purpose of this page is to serve as a checklist of all sections of code in t
 | SwitchState | Public static void method. | Yes |  | Yes |  |
 | EndCurrentState | Public static void method. | Yes |  | Yes |  |
 | SetDifficulty | Public static void method. | Yes |  | Yes |  |
+
+## GameLogic
+| Section | Description | Present in VB? | Comments | Present in C#? | Comments |
+| :--- |:---|:---|:--- |:---|:---|
+| Main | Public static void method. | Yes |  | Yes |  |
+
+## GameResources
+| Section | Description | Present in VB? | Comments | Present in C#? | Comments |
+| :--- |:---|:---|:--- |:---|:---|
+| LoadFonts | Private static void method. | Yes |  | Yes |  |
+| LoadImages | Private static void method. | Yes |  | Yes |  |
+| LoadSounds | Private static void method. | Yes |  | Yes |  |
+| LoadMusic | Private static void method. | Yes |  | Yes |  |
+| GameFont | Public static method. Returns Font. | Yes |  | Yes |  |
+| GameImage | Public static method. Returns Bitmap. | Yes |  | Yes |  |
+| GameSound | Public static method. Returns SoundEffect. | Yes |  | Yes |  |
+| GameMusic | Public static method. Returns Music. | Yes |  | Yes |  |
+| LoadResources | Public static void method. | Yes |  | Yes |  |
+| ShowLoadingScreen | Private static void method. | Yes |  | Yes |  |
+| PlaySwinGameIntro | Private static void method. | Yes |  | Yes |  |
+| ShowMessage | Private static void method. | Yes |  | Yes |  |
+| EndLoadingScreen | Private static void method. | Yes |  | Yes |  |
+| NewFont | Private static void method. | Yes |  | Yes |  |
+| NewIamge | Private static void method. | Yes |  | Yes |  |
+| NewTransparentColorImage | Private static void method. | Yes |  | Yes |  |
+| NewTransparentColourImage | Private static void method. | Yes |  | Yes |  |
+| NewSound | Private static void method. | Yes |  | Yes |  |
+| NewMusic | Private static void method. | Yes |  | Yes |  |
+| FreeFonts | Private static void method. | Yes |  | Yes |  |
+| FreeImages | Private static void method. | Yes |  | Yes |  |
+| FreeSounds | Private static void method. | Yes |  | Yes |  |
+| FreeMusic | Private static void method. | Yes |  | Yes |  |
+| FreeResources | Private static void method. | Yes |  | Yes |  |
+## GameState
+| Section | Description | Present in VB? | Comments | Present in C#? | Comments |
+| :--- |:---|:---|:--- |:---|:---|
+| LoadFonts | Private static void method. | Yes |  | Yes |  |
