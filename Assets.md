@@ -2,6 +2,7 @@
 
 ## Visual Assets
 Models/pictures for the 5 ship types: Carrier, Battleship, Submarine, Destroyer, Patrol Ship
+
 Water texture
 
 Could also include:
