@@ -298,7 +298,7 @@ The purpose of this page is to serve as a checklist of all sections of code in t
 | :--- |:---|:---|:--- |:---|:---|
 | TileView | Public enum. | Yes |  | Yes |  |
 
-## Tile
+## UtilityFunctions
 | Section | Description | Present in VB? | Comments | Present in C#? | Comments |
 | :--- |:---|:---|:--- |:---|:---|
 | IsMouseInRectangle | Public static method. Returns bool. | Yes |  | Yes |  |
